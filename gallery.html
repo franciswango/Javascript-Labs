@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Greenfield Community Library - Gallery</title>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Browse Books</a>
+    <a href="register.html">Membership</a>
+    <a href="gallery.html" class="active">Gallery</a>
+  </nav>
+
+  <!-- Page Header -->
+  <header>
+    <h1>Book Gallery</h1>
+    <p>Hover over a book cover to discover more about it.</p>
+  </header>
+
+  <main>
+
+    <!-- How to Use -->
+    <section>
+      <h2>How to Use This Gallery</h2>
+      <p>
+        Each card shows a book from our collection. <strong>Hover your mouse over a card</strong>
+        to flip it and see the book&apos;s details, author, and current availability.
+        Click on any book&apos;s page in <a href="books.html">Browse Books</a> to check it out.
+      </p>
+    </section>
+
+    <!-- Fiction Gallery -->
+    <section>
+      <h2>Featured Fiction</h2>
+      <p>Some of the most-loved fiction titles in our library.</p>
+
+      <div class="gallery-grid">
+
+        <!-- Card 1 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780385474542-M.jpg"
+                   alt="Things Fall Apart book cover"
+                   onerror="this.style.background='#1B4332';this.alt='Things Fall Apart'">
+              <div class="caption">Things Fall Apart</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Things Fall Apart</h3>
+              <p>By Chinua Achebe</p>
+              <p>Year: 1958</p>
+              <p>A landmark of African literature exploring Igbo culture and the impact of colonialism.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780307455925-M.jpg"
+                   alt="Americanah book cover"
+                   onerror="this.style.background='#2D6A4F';this.alt='Americanah'">
+              <div class="caption">Americanah</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Americanah</h3>
+              <p>By Chimamanda Ngozi Adichie</p>
+              <p>Year: 2013</p>
+              <p>A powerful story of love, race, and identity across Nigeria and America.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780006548409-M.jpg"
+                   alt="The River and the Source book cover"
+                   onerror="this.style.background='#C9973A';this.alt='The River and the Source'">
+              <div class="caption">The River and the Source</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>The River and the Source</h3>
+              <p>By Margaret Ogola</p>
+              <p>Year: 1994</p>
+              <p>A moving saga following Kenyan women across three generations.</p>
+              <span class="badge badge-borrowed">&#10005; Borrowed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9781400095209-M.jpg"
+                   alt="Half of a Yellow Sun book cover"
+                   onerror="this.style.background='#1B4332';this.alt='Half of a Yellow Sun'">
+              <div class="caption">Half of a Yellow Sun</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Half of a Yellow Sun</h3>
+              <p>By Chimamanda Ngozi Adichie</p>
+              <p>Year: 2006</p>
+              <p>Set during the Nigerian Civil War, a story of love and loss.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Non-Fiction Gallery -->
+    <section>
+      <h2>Featured Non-Fiction</h2>
+      <p>Eye-opening books from history, science, and personal development.</p>
+
+      <div class="gallery-grid">
+
+        <!-- Card 5 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780062316110-M.jpg"
+                   alt="Sapiens book cover"
+                   onerror="this.style.background='#2D6A4F';this.alt='Sapiens'">
+              <div class="caption">Sapiens</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Sapiens</h3>
+              <p>By Yuval Noah Harari</p>
+              <p>Year: 2011</p>
+              <p>A sweeping history of the human species from the Stone Age to the present.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg"
+                   alt="Atomic Habits book cover"
+                   onerror="this.style.background='#1B4332';this.alt='Atomic Habits'">
+              <div class="caption">Atomic Habits</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Atomic Habits</h3>
+              <p>By James Clear</p>
+              <p>Year: 2018</p>
+              <p>A practical guide on building good habits and breaking bad ones.</p>
+              <span class="badge badge-borrowed">&#10005; Borrowed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780316548984-M.jpg"
+                   alt="Long Walk to Freedom book cover"
+                   onerror="this.style.background='#C9973A';this.alt='Long Walk to Freedom'">
+              <div class="caption">Long Walk to Freedom</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Long Walk to Freedom</h3>
+              <p>By Nelson Mandela</p>
+              <p>Year: 1994</p>
+              <p>The autobiography of one of history&apos;s greatest leaders.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780553296983-M.jpg"
+                   alt="The Diary of a Young Girl book cover"
+                   onerror="this.style.background='#2D6A4F';this.alt='The Diary of a Young Girl'">
+              <div class="caption">The Diary of a Young Girl</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>The Diary of a Young Girl</h3>
+              <p>By Anne Frank</p>
+              <p>Year: 1947</p>
+              <p>The real diary of a Jewish girl hiding during World War II.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Children's Books Gallery -->
+    <section>
+      <h2>Children&apos;s Corner</h2>
+      <p>Colourful books for our youngest readers.</p>
+
+      <div class="gallery-grid">
+
+        <!-- Card 9 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780399226908-M.jpg"
+                   alt="The Very Hungry Caterpillar book cover"
+                   onerror="this.style.background='#27AE60';this.alt='The Very Hungry Caterpillar'">
+              <div class="caption">The Very Hungry Caterpillar</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>The Very Hungry Caterpillar</h3>
+              <p>By Eric Carle</p>
+              <p>Age range: 2&ndash;5 years</p>
+              <p>A beloved classic about a caterpillar&apos;s journey to becoming a butterfly.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780810993136-M.jpg"
+                   alt="Diary of a Wimpy Kid book cover"
+                   onerror="this.style.background='#E8F5E9';this.alt='Diary of a Wimpy Kid'">
+              <div class="caption">Diary of a Wimpy Kid</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Diary of a Wimpy Kid</h3>
+              <p>By Jeff Kinney</p>
+              <p>Age range: 8&ndash;12 years</p>
+              <p>The hilarious adventures of middle-schooler Greg Heffley.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="https://covers.openlibrary.org/b/isbn/9780142410318-M.jpg"
+                   alt="Charlie and the Chocolate Factory book cover"
+                   onerror="this.style.background='#C9973A';this.alt='Charlie and the Chocolate Factory'">
+              <div class="caption">Charlie and the Chocolate Factory</div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Charlie and the Chocolate Factory</h3>
+              <p>By Roald Dahl</p>
+              <p>Age range: 7&ndash;11 years</p>
+              <p>Charlie wins a golden ticket and enters Willy Wonka&apos;s magical factory.</p>
+              <span class="badge badge-available">&#10003; Available</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <h2>Want to Borrow a Book?</h2>
+      <p>Browse the full list of available titles or register for a free membership to start borrowing today.</p>
+      <a href="books.html" class="btn" style="margin-right:12px;">Browse All Books</a>
+      <a href="register.html" class="btn btn-outline">Register Free</a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <address>
+      <strong>Greenfield Community Library</strong>
+      14 Booklover&apos;s Lane, Greenfield Town<br>
+      Tel: +254 700 123 456 &nbsp;|&nbsp;
+      Email: <a href="mailto:info@greenfieldlibrary.org">info@greenfieldlibrary.org</a>
+    </address>
+    <small>&copy; 2026 Greenfield Community Library. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

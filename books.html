@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Greenfield Community Library - Browse Books</title>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html" class="active">Browse Books</a>
+    <a href="register.html">Membership</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <!-- Page Header -->
+  <header>
+    <h1>Browse Our Book Collection</h1>
+    <p>Explore books available across all our categories.</p>
+    <p>Members may borrow up to <strong>5 books</strong> at a time.</p>
+  </header>
+
+  <main>
+
+    <!-- How Borrowing Works -->
+    <section>
+      <h2>How Borrowing Works</h2>
+      <p>Follow these simple steps to borrow a book from our library:</p>
+      <ol>
+        <li><a href="register.html">Register</a> for a membership (free of charge).</li>
+        <li>Visit the library and present your membership card at the front desk.</li>
+        <li>Choose up to 5 books from any category.</li>
+        <li>Books may be kept for <strong>14 days</strong> and renewed once.</li>
+        <li>Return books on time to avoid a small late-return fee.</li>
+      </ol>
+    </section>
+
+    <!-- Fiction Section -->
+    <section>
+      <h2>Fiction</h2>
+      <p>Lose yourself in captivating stories from local and international authors.</p>
+      <button id="highlightBtn" onclick="highlightAvailable()" class="btn">Highlight Available Books</button>
+      <br><br>
+      <table>
+        <caption>Fiction Books Available</caption>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Year</th>
+            <th>Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Things Fall Apart</td>
+            <td>Chinua Achebe</td>
+            <td>1958</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+          <tr>
+            <td>Americanah</td>
+            <td>Chimamanda Ngozi Adichie</td>
+            <td>2013</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+          <tr>
+            <td>The River and the Source</td>
+            <td>Margaret Ogola</td>
+            <td>1994</td>
+            <td class="borrowed">&#10005; Borrowed</td>
+          </tr>
+          <tr>
+            <td>Half of a Yellow Sun</td>
+            <td>Chimamanda Ngozi Adichie</td>
+            <td>2006</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Non-Fiction Section -->
+    <section>
+      <h2>Non-Fiction</h2>
+      <p>Expand your mind with factual works on history, science, business, and more.</p>
+      <table>
+        <caption>Non-Fiction Books Available</caption>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Year</th>
+            <th>Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sapiens: A Brief History of Humankind</td>
+            <td>Yuval Noah Harari</td>
+            <td>2011</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+          <tr>
+            <td>Atomic Habits</td>
+            <td>James Clear</td>
+            <td>2018</td>
+            <td class="borrowed">&#10005; Borrowed</td>
+          </tr>
+          <tr>
+            <td>Long Walk to Freedom</td>
+            <td>Nelson Mandela</td>
+            <td>1994</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+          <tr>
+            <td>The Diary of a Young Girl</td>
+            <td>Anne Frank</td>
+            <td>1947</td>
+            <td class="available">&#10003; Available</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Children's Books Section -->
+    <section>
+      <h2>Children&apos;s Books</h2>
+      <p>We have a dedicated corner full of colourful and fun books for young readers aged 4&ndash;12.</p>
+      <ul>
+        <li>The Very Hungry Caterpillar &mdash; Eric Carle</li>
+        <li>Diary of a Wimpy Kid &mdash; Jeff Kinney</li>
+        <li>Charlie and the Chocolate Factory &mdash; Roald Dahl</li>
+        <li>The Lion, the Witch and the Wardrobe &mdash; C.S. Lewis</li>
+        <li>Peppa Pig Story Collection &mdash; Various Authors</li>
+      </ul>
+    </section>
+
+    <!-- Science & Technology Section -->
+    <section>
+      <h2>Science &amp; Technology</h2>
+      <p>For the curious minds and future innovators in our community.</p>
+      <ul>
+        <li>A Brief History of Time &mdash; Stephen Hawking</li>
+        <li>The Gene: An Intimate History &mdash; Siddhartha Mukherjee</li>
+        <li>Introduction to Algorithms &mdash; Cormen, Leiserson, Rivest, Stein</li>
+        <li>The Innovators &mdash; Walter Isaacson</li>
+      </ul>
+    </section>
+
+    <!-- Library Rules -->
+    <section>
+      <h2>Library Rules &amp; Borrowing Policy</h2>
+      <p>We ask all members and visitors to respect the following rules:</p>
+      <ul>
+        <li>Maintain silence or speak quietly inside the library.</li>
+        <li>No food or drinks allowed near the bookshelves.</li>
+        <li>Handle all books with care &mdash; do not fold pages or write in borrowed books.</li>
+        <li>Return books by the due date stamped on your borrowing slip.</li>
+        <li>Lost books must be replaced or paid for at the current purchase price.</li>
+        <li>Children under 10 must be accompanied by an adult.</li>
+      </ul>
+      <p style="margin-top:14px;">Late return fee: <strong>KES 10 per book per day</strong> after the due date.</p>
+    </section>
+
+    <!-- Call to Action -->
+    <section>
+      <h2>Not a Member Yet?</h2>
+      <p>Membership is completely free! Register and start borrowing books today.</p>
+      <a href="register.html" class="btn" style="margin-right:12px;">Register Now &rarr;</a>
+      <a href="index.html" class="btn btn-outline">Back to Home</a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <address>
+      <strong>Greenfield Community Library</strong>
+      14 Booklover&apos;s Lane, Greenfield Town<br>
+      Tel: +254 700 123 456 &nbsp;|&nbsp;
+      Email: <a href="mailto:info@greenfieldlibrary.org">info@greenfieldlibrary.org</a>
+    </address>
+    <small>&copy; 2026 Greenfield Community Library. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

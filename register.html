@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Greenfield Community Library - Membership Registration</title>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Browse Books</a>
+    <a href="register.html" class="active">Membership</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <!-- Page Header -->
+  <header>
+    <h1>Membership Registration</h1>
+    <p>Join the Greenfield Community Library &mdash; <strong>completely free!</strong></p>
+    <p>Fields marked with <strong>*</strong> are required.</p>
+  </header>
+
+  <main>
+
+    <!-- Benefits Section -->
+    <section>
+      <h2>Why Become a Member?</h2>
+      <ul>
+        <li>Borrow up to <strong>5 books</strong> at a time for <strong>14 days</strong> each.</li>
+        <li>Access to free Wi-Fi within the library premises.</li>
+        <li>Receive newsletters with new arrivals and library events.</li>
+        <li>Reserve books in advance from our catalogue.</li>
+        <li>Access to our children&apos;s reading programmes and workshops.</li>
+        <li>Use of private study rooms (booking required).</li>
+      </ul>
+    </section>
+
+    <!-- Registration Form -->
+    <section>
+      <h2>Registration Form</h2>
+
+      <form action="#" method="post" onsubmit="return validateForm()">
+
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <p>
+            <label for="fullname">Full Name *</label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Jane Wanjiku Kamau" required>
+          </p>
+
+          <p>
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" name="dob" required>
+          </p>
+
+          <p>
+            <label for="id_number">National ID / Passport Number *</label>
+            <input type="text" id="id_number" name="id_number" placeholder="e.g. 12345678" required>
+          </p>
+
+          <p>
+            <span style="display:block; font-weight:700; margin-bottom:8px;">Gender *</span>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="prefer_not" name="gender" value="prefer_not_to_say">
+            <label for="prefer_not">Prefer not to say</label>
+          </p>
+        </fieldset>
+
+        <!-- Contact Details -->
+        <fieldset>
+          <legend>Contact Details</legend>
+
+          <p>
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="e.g. jane@email.com" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. +254 712 345 678" required>
+          </p>
+
+          <p>
+            <label for="address">Residential Address</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your home address here..."></textarea>
+          </p>
+        </fieldset>
+
+        <!-- Membership Preferences -->
+        <fieldset>
+          <legend>Membership Preferences</legend>
+
+          <p>
+            <label for="member_type">Membership Type *</label>
+            <select id="member_type" name="member_type" required>
+              <option value="">-- Select a type --</option>
+              <option value="individual">Individual (Adult 18+)</option>
+              <option value="student">Student</option>
+              <option value="child">Child (Under 18 &mdash; requires guardian)</option>
+              <option value="senior">Senior Citizen (60+)</option>
+              <option value="family">Family Membership</option>
+            </select>
+          </p>
+
+          <p>
+            <span style="display:block; font-weight:700; margin-bottom:8px;">Interests (select all that apply)</span>
+            <input type="checkbox" id="fiction" name="interests" value="fiction">
+            <label for="fiction">Fiction</label><br>
+            <input type="checkbox" id="nonfiction" name="interests" value="nonfiction">
+            <label for="nonfiction">Non-Fiction</label><br>
+            <input type="checkbox" id="science" name="interests" value="science">
+            <label for="science">Science &amp; Technology</label><br>
+            <input type="checkbox" id="history" name="interests" value="history">
+            <label for="history">History &amp; Biography</label><br>
+            <input type="checkbox" id="children" name="interests" value="children">
+            <label for="children">Children&apos;s Books</label><br>
+            <input type="checkbox" id="magazines" name="interests" value="magazines">
+            <label for="magazines">Magazines &amp; Periodicals</label>
+          </p>
+
+          <p>
+            <label for="newsletter">Would you like to receive our monthly newsletter?</label>
+            <select id="newsletter" name="newsletter">
+              <option value="yes">Yes, please send me updates</option>
+              <option value="no">No, thank you</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="hear_about">How did you hear about us?</label>
+            <input type="text" id="hear_about" name="hear_about" placeholder="e.g. Friend, social media, school...">
+          </p>
+        </fieldset>
+
+        <!-- Account Setup -->
+        <fieldset>
+          <legend>Set Up Your Library Account</legend>
+
+          <p>
+            <label for="username">Choose a Username *</label>
+            <input type="text" id="username" name="username" placeholder="e.g. janereads2026" required minlength="5" maxlength="20">
+            <small>Between 5 and 20 characters.</small>
+          </p>
+
+          <p>
+            <label for="password">Create a Password *</label>
+            <input type="password" id="password" name="password" required minlength="8">
+            <small>Minimum 8 characters.</small>
+          </p>
+
+          <p>
+            <label for="confirm_password">Confirm Password *</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+          </p>
+        </fieldset>
+
+        <!-- Terms and Conditions -->
+        <fieldset>
+          <legend>Agreement</legend>
+
+          <p>Please read and accept the following before submitting:</p>
+
+          <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">
+              I agree to abide by the <strong>Greenfield Community Library Rules and Borrowing Policy</strong>
+              as listed on the <a href="books.html">Browse Books</a> page. *
+            </label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="age_confirm" name="age_confirm" required>
+            <label for="age_confirm">
+              I confirm that the information provided above is accurate and truthful. *
+            </label>
+          </p>
+        </fieldset>
+
+        <p id="formError" class="error-message"></p>
+
+        <!-- Form Buttons -->
+        <p style="margin-top: 8px;">
+          <input type="submit" value="Submit Registration">
+          <input type="reset" value="Clear Form">
+        </p>
+
+      </form>
+    </section>
+
+    <!-- What Happens After -->
+    <section>
+      <h2>What Happens After You Register?</h2>
+      <ol>
+        <li>Your application will be reviewed within <strong>1&ndash;2 business days</strong>.</li>
+        <li>You will receive a confirmation email at the address you provided.</li>
+        <li>Visit the library with a valid ID to collect your <strong>membership card</strong>.</li>
+        <li>You may begin borrowing books immediately upon receiving your card!</li>
+      </ol>
+      <p style="margin-top:14px;">
+        For any queries, return to our <a href="index.html">Home page</a> for contact details,
+        or explore our <a href="books.html">Book Collection</a> while you wait.
+      </p>
+    </section>
+
+    <!-- Note for Minors -->
+    <section>
+      <h2>Note for Children &amp; Students Under 18</h2>
+      <p>
+        If registering a child under the age of 18, a parent or guardian must accompany the child
+        to the library to co-sign the membership agreement. The child&apos;s membership will be
+        linked to the guardian&apos;s account for borrowing supervision.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <address>
+      <strong>Greenfield Community Library</strong>
+      14 Booklover&apos;s Lane, Greenfield Town<br>
+      Tel: +254 700 123 456 &nbsp;|&nbsp;
+      Email: <a href="mailto:info@greenfieldlibrary.org">info@greenfieldlibrary.org</a>
+    </address>
+    <small>&copy; 2026 Greenfield Community Library. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
